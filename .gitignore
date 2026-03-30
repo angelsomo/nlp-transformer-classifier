@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+
+models/transformer/checkpoints/
+models/transformer/final_model/
+
+.DS_Store
+Thumbs.db

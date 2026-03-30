@@ -1,0 +1,376 @@
+title,category,label_id,predicted_label_id,predicted_label,correct
+Carolina parboiled rice white,rice,5,5,rice,True
+Kri Kri vanilla kids yoghurt 200g,yogurt,9,9,yogurt,True
+popcorn 3alfa snacks 90g,snacks,6,6,snacks,True
+natural water still 500ML,water,8,8,water,True
+LIGHT MOZZARELLA 250G,cheese,0,0,cheese,True
+natural water Aura 500ml,water,8,8,water,True
+Zagori natural water 500 ml,water,8,8,water,True
+3ALFA SNACKS POPCORN SALTED,snacks,6,6,snacks,True
+Olympos greek yogurt 1kg,yogurt,9,9,yogurt,True
+feta classic 200gr,cheese,0,0,cheese,True
+Lavazza filter coffee 100g,coffee,2,2,coffee,True
+Purina cat food chicken,pet_food,4,4,pet_food,True
+cat food 85g,pet_food,4,4,pet_food,True
+dry food salmon 400g,pet_food,4,4,pet_food,True
+crackers cheese 200g,snacks,6,6,snacks,True
+Schweppes soda classic 4pk,soft_drinks,7,7,soft_drinks,True
+filter coffee Jacobs 100g,coffee,2,2,coffee,True
+Misko macaroni 500GR,pasta,3,3,pasta,True
+still water,water,8,8,water,True
+Sprite lemonade 1.5L,soft_drinks,7,7,soft_drinks,True
+Papadopoulou chocolate wafers 200g,snacks,6,6,snacks,True
+Barilla spaghetti No6,pasta,3,3,pasta,True
+cola Pepsi 500ml,soft_drinks,7,7,soft_drinks,True
+strained yoghurt Olympos 500g,yogurt,9,9,yogurt,True
+wet food 400 gr,pet_food,4,4,pet_food,True
+floor cleaner fresh,cleaning_supplies,1,1,cleaning_supplies,True
+dog food chicken 400g,pet_food,4,4,pet_food,True
+laundry detergent 1l,cleaning_supplies,1,1,cleaning_supplies,True
+Cat Food Whiskas 400G,pet_food,4,4,pet_food,True
+Melissa spaghetti 500g,pasta,3,3,pasta,True
+Korpi natural mineral water 500ml,water,8,8,water,True
+Pedigree adult dog food 3kg,pet_food,4,4,pet_food,True
+greek yogurt 2%,yogurt,9,9,yogurt,True
+Delta kids yogurt 200g,yogurt,9,9,yogurt,True
+Whiskas wet food salmon,pet_food,4,4,pet_food,True
+Kolios gouda light 200g,cheese,0,0,cheese,True
+Arla cheddar light 200g,cheese,0,0,cheese,True
+Barilla linguine No7 500 gr,pasta,3,3,pasta,True
+multi surface cleaner Ajax 2L,cleaning_supplies,1,1,cleaning_supplies,True
+wet food salmon,pet_food,4,4,pet_food,True
+Arla Gouda Classic,cheese,0,0,cheese,True
+Friesland mozzarella classic 250g,cheese,0,0,cheese,True
+Doritos corn chips cheese,snacks,6,6,snacks,True
+cappuccino mix decaf,coffee,2,2,coffee,True
+Klinex multi surface cleaner fresh 1L,cleaning_supplies,1,1,cleaning_supplies,True
+dry food,pet_food,4,4,pet_food,True
+Fanta lemon orange soda 1.5L,soft_drinks,7,7,soft_drinks,True
+cappuccino mix strong,coffee,2,2,coffee,True
+Fairy dish soap sensitive 500 ml,cleaning_supplies,1,1,cleaning_supplies,True
+peanuts salted,snacks,6,6,snacks,True
+Whiskas cat food 85g,pet_food,4,4,pet_food,True
+long grain rice uncle ben's 1kg,rice,5,5,rice,True
+ESPRESSO DARK ROAST,coffee,2,2,coffee,True
+dishwasher tablets classic,cleaning_supplies,1,1,cleaning_supplies,True
+KORPI MINERAL WATER STILL 500ML,water,8,8,water,True
+greek coffee strong,coffee,2,2,coffee,True
+spagheti classic,pasta,3,3,pasta,True
+jasmine rice easy cook,rice,5,5,rice,True
+STRAINED YOGURT OLYMPOS 1KG,yogurt,9,9,yogurt,True
+Feta Sliced,cheese,0,0,cheese,True
+Dishwasher Tablets Classic,cleaning_supplies,1,1,cleaning_supplies,True
+Fage greek yogurt 500gr,yogurt,9,9,yogurt,True
+NATURAL WATER,water,8,8,water,True
+peanuts salted 150g,snacks,6,6,snacks,True
+wet food 100g,pet_food,4,4,pet_food,True
+Klinex bleach 1L,cleaning_supplies,1,1,cleaning_supplies,True
+kids yogurt vanilla,yogurt,9,9,yogurt,True
+PURINA DRY FOOD CHICKEN,pet_food,4,4,pet_food,True
+espresso classic,coffee,2,2,coffee,True
+greek coffee,coffee,2,2,coffee,True
+Zagori natural water 1.5L,water,8,8,water,True
+mozzarella 200GR,cheese,0,0,cheese,True
+crackers TUC 200g,snacks,6,6,snacks,True
+Olympos 0% strained yogurt 200g,yogurt,9,9,yogurt,True
+Monster energy drink 330ML,soft_drinks,7,7,soft_drinks,True
+macaroni Misko 400g,pasta,3,3,pasta,True
+Fage greek yogurt full fat,yogurt,9,9,yogurt,True
+Lay's potato chips salted 125g,snacks,6,6,snacks,True
+natural water Zagori 500ml,water,8,8,water,True
+risotto rice 1 kg,rice,5,5,rice,True
+Illy espresso classic,coffee,2,2,coffee,True
+TUC crackers 200gr,snacks,6,6,snacks,True
+natural water still 1L,water,8,8,water,True
+popcorn 70g,snacks,6,6,snacks,True
+MULTI SURFACE CLEANER ANTIBACTERIAL,cleaning_supplies,1,1,cleaning_supplies,True
+crackers classic 125 g,snacks,6,6,snacks,True
+family pack mozzarella Friesland 200g,cheese,0,0,cheese,True
+ENERGY DRINK CLASSIC,soft_drinks,7,7,soft_drinks,True
+MOZZARELLA 250G,cheese,0,0,cheese,True
+premium penne whole wheat,pasta,3,3,pasta,True
+Zagori water 1.5L,water,8,8,water,True
+Friesland classic mozzarella 200gr,cheese,0,0,cheese,True
+Klinex fresh multi surface cleaner 1L,cleaning_supplies,1,1,cleaning_supplies,True
+Agrino parboiled rice classic 1kg,rice,5,5,rice,True
+cat food beef 100g,pet_food,4,4,pet_food,True
+Nescafe decaf instant coffee 95g,coffee,2,2,coffee,True
+Jacobs filter coffee dark roast,coffee,2,2,coffee,True
+energy drink Monster 330ml,soft_drinks,7,7,soft_drinks,True
+greek yogurt 1 kg,yogurt,9,9,yogurt,True
+basmati rice premium 500g,rice,5,5,rice,True
+premium basmati rice 500g,rice,5,5,rice,True
+cola 1L,soft_drinks,7,7,soft_drinks,True
+cappuccino mix Nescafe 100g,coffee,2,2,coffee,True
+cola classic,soft_drinks,7,7,soft_drinks,True
+3A white long grain rice 1kg,rice,5,5,rice,True
+carolina long grain rice 1kg,rice,5,5,rice,True
+family pack Carolina long grain rice white 500g,rice,5,5,rice,True
+Barilla linguine No6 400gr,pasta,3,3,pasta,True
+cheddar mature,cheese,0,0,cheese,True
+Illy espresso 250g,coffee,2,2,coffee,True
+Monster Sugar Free Energy Drink 330Ml,soft_drinks,7,7,soft_drinks,True
+Barilla spaghetti No7 500g,pasta,3,3,pasta,True
+Royal Canin adult wet food 85g,pet_food,4,4,pet_food,True
+jasmine rice classic 500 gr,rice,5,5,rice,True
+vanilla drink yogurt 200g family pack,yogurt,9,9,yogurt,True
+cola 500 ml premium,soft_drinks,7,7,soft_drinks,True
+dish soap fresh,cleaning_supplies,1,1,cleaning_supplies,True
+WHISKAS WET FOOD BEEF 400G,pet_food,4,4,pet_food,True
+TUC crackers 90g,snacks,6,6,snacks,True
+Agrino basmati rice classic,rice,5,5,rice,True
+cappuccino mix strong 95g,coffee,2,2,coffee,True
+Peanuts Salted,snacks,6,6,snacks,True
+President classic cheddar 250g,cheese,0,0,cheese,True
+linguine No7 500g,pasta,3,3,pasta,True
+mozarella classic,cheese,0,0,cheese,True
+coca cola zero cola 1.5l,soft_drinks,7,7,soft_drinks,True
+economy pack Pepsi cola,soft_drinks,7,7,soft_drinks,True
+Ajax floor cleaner 1L,cleaning_supplies,1,1,cleaning_supplies,True
+crackers cheese,snacks,6,6,snacks,True
+filter coffee traditional 250g,coffee,2,2,coffee,True
+Agrino parboiled rice,rice,5,5,rice,True
+Misko macaroni No6 500g,pasta,3,3,pasta,True
+macaroni rigate 1kg family pack,pasta,3,3,pasta,True
+grated cheese classic,cheese,0,0,cheese,True
+3A jasmine rice classic 1KG,rice,5,5,rice,True
+parboiled rice classic 500g,rice,5,5,rice,True
+KLINEX CLASSIC BLEACH 1L,cleaning_supplies,1,1,cleaning_supplies,True
+Arla sliced gouda 250g,cheese,0,0,cheese,True
+cheddar 200 g,cheese,0,0,cheese,True
+classic wet food 400g,pet_food,4,4,pet_food,True
+potato chips plain 70g,snacks,6,6,snacks,True
+Dettol multi surface cleaner antibacterial,cleaning_supplies,1,1,cleaning_supplies,True
+feta 200 gr,cheese,0,0,cheese,True
+Skip laundry detergent 1 ltr,cleaning_supplies,1,1,cleaning_supplies,True
+linguine 1kg light,pasta,3,3,pasta,True
+Soda Lemon 500Ml,soft_drinks,7,7,soft_drinks,True
+Doritos corn chips bbq premium,snacks,6,6,snacks,True
+long grain rice 500GR,rice,5,5,rice,True
+Delta drink yogurt peach 200g,yogurt,9,9,yogurt,True
+JACOBS ESPRESSO 95G,coffee,2,2,coffee,True
+wet food junior 85g,pet_food,4,4,pet_food,True
+classic Agrino parboiled rice easy cook,rice,5,5,rice,True
+premium popcorn plain 70 gr,snacks,6,6,snacks,True
+3Alfa Snacks popcorn salted,snacks,6,6,snacks,True
+Arla gouda 200g,cheese,0,0,cheese,True
+fusilli rigate 1kg,pasta,3,3,pasta,True
+Sprite lemonade 330ml,soft_drinks,7,7,soft_drinks,True
+Cookies Vanilla,snacks,6,6,snacks,True
+Ajax fresh floor cleaner 1L,cleaning_supplies,1,1,cleaning_supplies,True
+Mevgal greek yogurt,yogurt,9,9,yogurt,True
+family pack espresso dark roast,coffee,2,2,coffee,True
+Fage strained yogurt 1 kg,yogurt,9,9,yogurt,True
+risotto rice white 500g,rice,5,5,rice,True
+Lavazza filter coffee dark roast,coffee,2,2,coffee,True
+Aura natural water,water,8,8,water,True
+espresso 250GR,coffee,2,2,coffee,True
+Friskies dry food adult 100g,pet_food,4,4,pet_food,True
+potato chips salted premium,snacks,6,6,snacks,True
+Spaghetti Whole Wheat,pasta,3,3,pasta,True
+Pedigree junior dog food 3kg,pet_food,4,4,pet_food,True
+still water Korpi 500ml,water,8,8,water,True
+Lay's potato chips 150g,snacks,6,6,snacks,True
+strained yogurt 200GR,yogurt,9,9,yogurt,True
+Carolina long grain rice premium,rice,5,5,rice,True
+mineral water natural,water,8,8,water,True
+Pedigree dog food adult 100g,pet_food,4,4,pet_food,True
+cola Coca Cola 1L,soft_drinks,7,7,soft_drinks,True
+family pack President mozarella 150g,cheese,0,0,cheese,True
+Melissa No6 spaghetti 500g light,pasta,3,3,pasta,True
+peanuts salted 90GR,snacks,6,6,snacks,True
+yogurt Mevgal 200g,yogurt,9,9,yogurt,True
+penne classic 400 g,pasta,3,3,pasta,True
+filter coffee - medium roast 250 g,coffee,2,2,coffee,True
+Lipton peach iced tea 1.5 LT,soft_drinks,7,7,soft_drinks,True
+WHISKAS CAT FOOD BEEF 400G,pet_food,4,4,pet_food,True
+Espresso 100G,coffee,2,2,coffee,True
+crackers 90 g,snacks,6,6,snacks,True
+espresso dark roast 95 g,coffee,2,2,coffee,True
+Arla cheddar sliced,cheese,0,0,cheese,True
+Carolina risotto rice white,rice,5,5,rice,True
+Fairy dish soap sensitive 500ml,cleaning_supplies,1,1,cleaning_supplies,True
+linguine No6,pasta,3,3,pasta,True
+Theoni sparkling water,water,8,8,water,True
+Arla cheddar 250g,cheese,0,0,cheese,True
+cola Coca Cola 1.5L,soft_drinks,7,7,soft_drinks,True
+bleach 750ml,cleaning_supplies,1,1,cleaning_supplies,True
+mineral water natural 500ML,water,8,8,water,True
+greek yogurt strawberry 200GR,yogurt,9,9,yogurt,True
+greek coffee classic 100g,coffee,2,2,coffee,True
+RED BULL ENERGY DRINK CLASSIC,soft_drinks,7,7,soft_drinks,True
+yogurt vanilla,yogurt,9,9,yogurt,True
+Monster zero energy drink 330ml,soft_drinks,7,7,soft_drinks,True
+Lavazza dark roast filter coffee 100g,coffee,2,2,coffee,True
+orange soda Fanta 500ml,soft_drinks,7,7,soft_drinks,True
+Mevgal yogurt 1kg,yogurt,9,9,yogurt,True
+dog food adult 3kg,pet_food,4,4,pet_food,True
+Friskies Adult Dry Food 1.5Kg,pet_food,4,4,pet_food,True
+fresh Aura sparkling water,water,8,8,water,True
+Dettol multi surface cleaner antibacterial 1L,cleaning_supplies,1,1,cleaning_supplies,True
+spaghetti No6,pasta,3,3,pasta,True
+Whiskas sterilized cat food 85g,pet_food,4,4,pet_food,True
+cola 330ml,soft_drinks,7,7,soft_drinks,True
+light laundry detergent classic 2lt,cleaning_supplies,1,1,cleaning_supplies,True
+Strained Yogurt 500G,yogurt,9,9,yogurt,True
+mineral water Vikos 1.5L,water,8,8,water,True
+grated cheese classic premium,cheese,0,0,cheese,True
+instant coffee strong 200g,coffee,2,2,coffee,True
+Whiskas wet food,pet_food,4,4,pet_food,True
+yogurt peach,yogurt,9,9,yogurt,True
+economy pack corn chips Doritos 70g,snacks,6,6,snacks,True
+Linguine 1Kg,pasta,3,3,pasta,True
+natural water still,water,8,8,water,True
+Lemonade 330Ml,soft_drinks,7,7,soft_drinks,True
+Ajax pine floor cleaner 2 LT,cleaning_supplies,1,1,cleaning_supplies,True
+Royal Canin junior wet food 85g,pet_food,4,4,pet_food,True
+gouda light,cheese,0,0,cheese,True
+water 1.5L,water,8,8,water,True
+Dodoni classic feta 400g,cheese,0,0,cheese,True
+Pedigree treats beef 3kg economy pack,pet_food,4,4,pet_food,True
+Fanta orange soda 330ml,soft_drinks,7,7,soft_drinks,True
+Olympos greek yogurt full fat 1 kg,yogurt,9,9,yogurt,True
+instant coffee strong 100g fresh,coffee,2,2,coffee,True
+Greek Coffee Strong,coffee,2,2,coffee,True
+basmati rice agrino 1kg,rice,5,5,rice,True
+Ajax pine multi surface cleaner 750ml,cleaning_supplies,1,1,cleaning_supplies,True
+fusilli Barilla 500g,pasta,3,3,pasta,True
+President mature edam 250g,cheese,0,0,cheese,True
+Oreo cookies classic,snacks,6,6,snacks,True
+ZAGORI NATURAL WATER 500ML,water,8,8,water,True
+PEANUTS ROASTED,snacks,6,6,snacks,True
+Sprite lemonade 500ml,soft_drinks,7,7,soft_drinks,True
+Fage yogurt 500g,yogurt,9,9,yogurt,True
+Oreo cookies 125g,snacks,6,6,snacks,True
+floor cleaner lemon,cleaning_supplies,1,1,cleaning_supplies,True
+drink yogurt 200g,yogurt,9,9,yogurt,True
+spaghetti Barilla 400g,pasta,3,3,pasta,True
+premium espresso decaf 100g,coffee,2,2,coffee,True
+wet food sterilized,pet_food,4,4,pet_food,True
+Friesland mozzarella,cheese,0,0,cheese,True
+instant coffee,coffee,2,2,coffee,True
+Korpi mineral water,water,8,8,water,True
+spaghetti 400gr,pasta,3,3,pasta,True
+greek yogurt Fage 3x200g fresh,yogurt,9,9,yogurt,True
+Pepsi cola 1.5 ltr,soft_drinks,7,7,soft_drinks,True
+economy pack Zagori water still,water,8,8,water,True
+potato chips plain,snacks,6,6,snacks,True
+fusilli Misko 1kg,pasta,3,3,pasta,True
+Skip laundry detergent sensitive 1 ltr light,cleaning_supplies,1,1,cleaning_supplies,True
+Red Bull energy drink classic 250ml,soft_drinks,7,7,soft_drinks,True
+dog food beef 3kg,pet_food,4,4,pet_food,True
+Carolina long grain rice white 500g,rice,5,5,rice,True
+Kri Kri greek yoghurt 500g,yogurt,9,9,yogurt,True
+lemonade 330ml,soft_drinks,7,7,soft_drinks,True
+strained yoghurt 0%,yogurt,9,9,yogurt,True
+Olympos greek yogurt,yogurt,9,9,yogurt,True
+pedigree dog food,pet_food,4,4,pet_food,True
+edam mature 150g,cheese,0,0,cheese,True
+long grain rice brown 500g,rice,5,5,rice,True
+Illy espresso 250gr,coffee,2,2,coffee,True
+Vikos mineral water natural,water,8,8,water,True
+spaghetti classic 400g,pasta,3,3,pasta,True
+premium Kri Kri peach kids yogurt 500g,yogurt,9,9,yogurt,True
+basmati rice 2kg,rice,5,5,rice,True
+Bravo filter coffee 250g,coffee,2,2,coffee,True
+TUC crackers plain 90g,snacks,6,6,snacks,True
+still water 1.5 ltr,water,8,8,water,True
+tonic lemon 500ML,soft_drinks,7,7,soft_drinks,True
+espresso dark roast premium,coffee,2,2,coffee,True
+fresh feta Dodoni 500g,cheese,0,0,cheese,True
+edam light 150g family pack,cheese,0,0,cheese,True
+multi surface cleaner 500ml,cleaning_supplies,1,1,cleaning_supplies,True
+lemonade zero 500ml,soft_drinks,7,7,soft_drinks,True
+lemonade orange 1.5L economy pack,soft_drinks,7,7,soft_drinks,True
+Friskies cat food chicken,pet_food,4,4,pet_food,True
+Greek Yogurt 2%,yogurt,9,9,yogurt,True
+corn chips bbq,snacks,6,6,snacks,True
+Skip laundry detergent fresh 1L,cleaning_supplies,1,1,cleaning_supplies,True
+Iced Tea Peach 330Ml,soft_drinks,7,7,soft_drinks,True
+Uncle Ben's brown basmati rice 1kg light,rice,5,5,rice,True
+Fage strained yogurt 0%,yogurt,9,9,yogurt,True
+Monster energy drink 500ml,soft_drinks,7,7,soft_drinks,True
+Nescafe instant coffee 200g,coffee,2,2,coffee,True
+dishwasher tablets,cleaning_supplies,1,1,cleaning_supplies,True
+sparkling water Vikos 1.5L,water,8,8,water,True
+kids yogurt 2%,yogurt,9,9,yogurt,True
+FAIRY FRESH DISH SOAP 500ML,cleaning_supplies,1,1,cleaning_supplies,True
+JASMINE RICE,rice,5,5,rice,True
+LONG GRAIN RICE CLASSIC,rice,5,5,rice,True
+Carolina long grain rice 500g,rice,5,5,rice,True
+tonic lemon economy pack,soft_drinks,7,7,soft_drinks,True
+popcorn plain,snacks,6,6,snacks,True
+Agrino parboiled rice premium 2kg,rice,5,5,rice,True
+drink yogurt strawberry,yogurt,9,9,yogurt,True
+greek yogurt Mevgal 200g,yogurt,9,9,yogurt,True
+strawberry kids yogurt 200g,yogurt,9,9,yogurt,True
+No6 linguine 1kg,pasta,3,3,pasta,True
+WHISKAS WET FOOD SALMON,pet_food,4,4,pet_food,True
+sparkling water premium,water,8,8,water,True
+wafers 200g light,snacks,6,6,snacks,True
+still water 500ml,water,8,8,water,True
+Oreo cookies chocolate 90g,snacks,6,6,snacks,True
+classic greek coffee 200g,coffee,2,2,coffee,True
+Nescafe instant coffee strong light,coffee,2,2,coffee,True
+Melissa macaroni No6,pasta,3,3,pasta,True
+Multi Surface Cleaner 2 ltr,cleaning_supplies,1,1,cleaning_supplies,True
+penne rigate,pasta,3,3,pasta,True
+multi surface cleaner Dettol 1L,cleaning_supplies,1,1,cleaning_supplies,True
+Klinex Multi Surface Cleaner 750Ml,cleaning_supplies,1,1,cleaning_supplies,True
+Dettol multi surface cleaner fresh 1L,cleaning_supplies,1,1,cleaning_supplies,True
+Fage yogurt 2%,yogurt,9,9,yogurt,True
+Whiskas cat food 400g,pet_food,4,4,pet_food,True
+edam Arla 250g,cheese,0,0,cheese,True
+sparkling water natural 1.5L,water,8,8,water,True
+MINERAL WATER NATURAL 500ML ECONOMY PACK,water,8,8,water,True
+corn chips bbq 70g,snacks,6,6,snacks,True
+Misko No6 penne 500g economy pack,pasta,3,3,pasta,True
+CAROLINA RISOTTO RICE 500G,rice,5,5,rice,True
+feta sliced 500g,cheese,0,0,cheese,True
+Klinex Bleach 750Ml,cleaning_supplies,1,1,cleaning_supplies,True
+mineral water avra 500ml,water,8,8,water,True
+Jacobs filter coffee 100GR,coffee,2,2,coffee,True
+Whiskas wet food sterilized,pet_food,4,4,pet_food,True
+DISH SOAP LEMON,cleaning_supplies,1,1,cleaning_supplies,True
+Vikos sparkling water 750ml,water,8,8,water,True
+macaroni 400g,pasta,3,3,pasta,True
+long grain rice 3A 500gr,rice,5,5,rice,True
+mineral water sparkling 500ml,water,8,8,water,True
+cola 1.5L fresh,soft_drinks,7,7,soft_drinks,True
+dog food sterilized,pet_food,4,4,pet_food,True
+potato chips 125gr,snacks,6,6,snacks,True
+long grain rice Carolina 1 kg,rice,5,5,rice,True
+Arla gouda light,cheese,0,0,cheese,True
+gouda classic 150g,cheese,0,0,cheese,True
+Misko penne classic,pasta,3,3,pasta,True
+Uncle Ben's long grain rice classic,rice,5,5,rice,True
+long grain rice brown,rice,5,5,rice,True
+multi surface cleaner 750ml,cleaning_supplies,1,1,cleaning_supplies,True
+FUSILLI MISKO 500G,pasta,3,3,pasta,True
+bbq potato chips 70g,snacks,6,6,snacks,True
+Dish Soap Fairy 500Ml,cleaning_supplies,1,1,cleaning_supplies,True
+Kolios gouda 200 g,cheese,0,0,cheese,True
+Royal Canin dog food adult,pet_food,4,4,pet_food,True
+Melissa macaroni whole wheat economy pack,pasta,3,3,pasta,True
+light soda classic 500ml,soft_drinks,7,7,soft_drinks,True
+penne 400 g,pasta,3,3,pasta,True
+Fage greek yogurt 1 kg,yogurt,9,9,yogurt,True
+classic parboiled rice premium,rice,5,5,rice,True
+long grain rice brown 1kg,rice,5,5,rice,True
+Papadopoulou wafers,snacks,6,6,snacks,True
+spaghetti No7 400g,pasta,3,3,pasta,True
+still water Korpi 750ml,water,8,8,water,True
+filter coffee Bravo 100g,coffee,2,2,coffee,True
+Lavazza filter coffee 100gr classic,coffee,2,2,coffee,True
+mineral water natural 1.5L,water,8,8,water,True
+Theoni mineral water,water,8,8,water,True
+fusilli No7 light,pasta,3,3,pasta,True
+dishwasher tablets lemon,cleaning_supplies,1,1,cleaning_supplies,True
+light dry food Friskies 400g,pet_food,4,4,pet_food,True
+mineral water 1.5L,water,8,8,water,True
+mozzarella Friesland 250g,cheese,0,0,cheese,True
+De Cecco Penne 400G,pasta,3,3,pasta,True
+Fanta lemonade,soft_drinks,7,7,soft_drinks,True
+MACARONI NO6 FAMILY PACK,pasta,3,3,pasta,True
+Kolios gouda light 200GR,cheese,0,0,cheese,True
+economy pack jasmine rice 500g,rice,5,5,rice,True

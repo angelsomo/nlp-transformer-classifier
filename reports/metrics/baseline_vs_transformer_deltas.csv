@@ -1,0 +1,4 @@
+metric,baseline,transformer,delta_transformer_minus_baseline
+accuracy,0.998,1.0,0.0020000000000000018
+macro_f1,0.998,1.0,0.0020000000000000018
+weighted_f1,0.998,1.0,0.0020000000000000018

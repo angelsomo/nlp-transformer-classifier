@@ -1,0 +1,12 @@
+{
+  "cheese": 0,
+  "cleaning_supplies": 1,
+  "coffee": 2,
+  "pasta": 3,
+  "pet_food": 4,
+  "rice": 5,
+  "snacks": 6,
+  "soft_drinks": 7,
+  "water": 8,
+  "yogurt": 9
+}

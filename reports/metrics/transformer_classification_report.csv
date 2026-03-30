@@ -1,0 +1,14 @@
+,precision,recall,f1-score,support
+cheese,1.0,1.0,1.0,37.0
+cleaning_supplies,1.0,1.0,1.0,37.0
+coffee,1.0,1.0,1.0,38.0
+pasta,1.0,1.0,1.0,38.0
+pet_food,1.0,1.0,1.0,38.0
+rice,1.0,1.0,1.0,37.0
+snacks,1.0,1.0,1.0,38.0
+soft_drinks,1.0,1.0,1.0,37.0
+water,1.0,1.0,1.0,37.0
+yogurt,1.0,1.0,1.0,38.0
+accuracy,1.0,1.0,1.0,1.0
+macro avg,1.0,1.0,1.0,375.0
+weighted avg,1.0,1.0,1.0,375.0

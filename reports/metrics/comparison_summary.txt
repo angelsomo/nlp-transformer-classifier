@@ -1,0 +1,11 @@
+# Model Comparison Summary
+
+Baseline model: tfidf_logistic_regression
+Transformer model: distilbert_transformer
+
+- accuracy: baseline=0.9980, transformer=1.0000, delta=0.0020 -> Transformer performed better
+- macro_f1: baseline=0.9980, transformer=1.0000, delta=0.0020 -> Transformer performed better
+- weighted_f1: baseline=0.9980, transformer=1.0000, delta=0.0020 -> Transformer performed better
+
+Note: Results should be interpreted in the context of a synthetic product-title dataset.
+Very high or perfect scores may indicate that the task is relatively clean and separable.

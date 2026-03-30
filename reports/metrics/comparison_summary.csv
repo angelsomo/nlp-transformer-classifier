@@ -1,0 +1,3 @@
+model_name,accuracy,macro_f1,weighted_f1
+tfidf_logistic_regression,0.998,0.998,0.998
+distilbert_transformer,1.0,1.0,1.0
